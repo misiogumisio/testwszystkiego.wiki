@@ -1,0 +1,1 @@
+Medalu? Nie medal ma dwie :D
