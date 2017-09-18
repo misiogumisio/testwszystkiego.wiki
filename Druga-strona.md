@@ -1,0 +1,1 @@
+Do sidebara potrzeba coś więcej niż jedną stronę
