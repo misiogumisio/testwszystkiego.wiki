@@ -1,3 +1,10 @@
-Chcę aby to była lista 2 i 3 strony. Jak to zrobić?
+* [Home](https://github.com/misiogumisio/testwszystkiego/wiki)
 
-Czyli co muszę?
+***
+
+* Lista stron
+
+  * [Druga](https://github.com/misiogumisio/testwszystkiego/wiki/Druga-strona)
+  * [Trzecia](https://github.com/misiogumisio/testwszystkiego/wiki/Trzecia-strona)
+
+* [Czwarta](https://github.com/misiogumisio/testwszystkiego/wiki/Czwarta-strona)
